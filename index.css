@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --radius-4xl: 2rem;
+  --radius-5xl: 3rem;
+  
+  --color-brand-50: #f5f7ff;
+  --color-brand-100: #ebf0fe;
+  --color-brand-200: #ced9fd;
+  --color-brand-300: #a1b8fa;
+  --color-brand-400: #6e8ef5;
+  --color-brand-500: #4666ed;
+  --color-brand-600: #3349de;
+  --color-brand-700: #2938c9;
+  --color-brand-800: #2630a3;
+  --color-brand-900: #242d82;
+  --color-brand-950: #15194d;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-zinc-900 bg-[#fcfcfc];
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight;
+  }
+}
+
+.glass-panel {
+  @apply bg-white/70 backdrop-blur-xl border border-white/20 shadow-xl;
+}
+
+.neo-blur {
+  @apply backdrop-blur-2xl bg-white/10 border border-white/10;
+}

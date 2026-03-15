@@ -1,0 +1,8 @@
+{
+  "name": "Eventic - Premium Ticketing & Events",
+  "description": "A sophisticated platform for discovering, booking, and selling tickets for world-class events, featuring AI-powered event creation and smart discovery.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
